@@ -1,0 +1,435 @@
+{
+  "schema_version": 1,
+  "source": {
+    "url": "http://virtual-home.org/documentation/master/_sources/kb/actions.rst.txt",
+    "fetched_at": "2026-05-19T08:47:31.452049+00:00",
+    "document": "VirtualHome actions handbook"
+  },
+  "program_format": {
+    "program": "<char{id}> [action] <object_name> (object_id)",
+    "parallel_separator": "|",
+    "action_arguments": [
+      "[action_name]",
+      "[action_name] arg1",
+      "[action_name] arg1 arg2"
+    ],
+    "object_format": "<object_name> (object_id)"
+  },
+  "actions": [
+    {
+      "display_name": "Walk",
+      "name": "walk",
+      "category": "navigation",
+      "aliases": [
+        "run",
+        "walktowards"
+      ],
+      "args": [
+        "obj1"
+      ],
+      "arity": 1,
+      "template": "[walk] <obj1> (id)",
+      "preconditions": [
+        "``character`` is not sitting",
+        "``obj1`` is reachable (not inside some closed container) or ``obj1`` is a room.",
+        "``obj1`` is not grabbed"
+      ],
+      "postconditions": [
+        "character will move at a distance close to the object, making sure it is visible.",
+        "if ``obj1`` is a room, character will move to the center of the room"
+      ],
+      "examples": [
+        "``[walk] <kitchen> (1)``"
+      ],
+      "raw_text": "Walk\n--------\nWalks to a room or object\n\n:Arguments: 1\n:Modifier: \n:Preconditions:\n   - ``character`` is not sitting\n   - ``obj1`` is reachable (not inside some closed container) or ``obj1`` is a room.\n   - ``obj1`` is not grabbed\n:Postconditions:\n   - character will move at a distance close to the object, making sure it is visible.\n   - if ``obj1`` is a room, character will move to the center of the room\n:Example:\n   - ``[walk] <kitchen> (1)``\n\n\n|br|"
+    },
+    {
+      "display_name": "Run",
+      "name": "run",
+      "category": "navigation",
+      "aliases": [
+        "walk",
+        "walktowards"
+      ],
+      "args": [
+        "obj1"
+      ],
+      "arity": 1,
+      "template": "[run] <obj1> (id)",
+      "preconditions": [
+        "``character`` is not sitting",
+        "``obj1`` is reachable (not inside some closed container) or ``obj1`` is a room.",
+        "``obj1`` is not grabbed"
+      ],
+      "postconditions": [
+        "character will move at a distance close to the object, making sure it is visible.",
+        "if ``obj1`` is a room, character will move to the center of the room"
+      ],
+      "examples": [
+        "``[run] <kitchen> (1)``"
+      ],
+      "raw_text": "Run\n--------\nRuns to a room or object\n\n:Arguments: 1\n:Modifier: \n:Preconditions:\n   - ``character`` is not sitting\n   - ``obj1`` is reachable (not inside some closed container) or ``obj1`` is a room.\n   - ``obj1`` is not grabbed\n:Postconditions:\n   - character will move at a distance close to the object, making sure it is visible.\n   - if ``obj1`` is a room, character will move to the center of the room\n:Example:\n   - ``[run] <kitchen> (1)``\n\n|br|"
+    },
+    {
+      "display_name": "Walktowards",
+      "name": "walktowards",
+      "category": "navigation",
+      "aliases": [
+        "walk",
+        "run"
+      ],
+      "args": [
+        "obj1"
+      ],
+      "arity": 1,
+      "template": "[walktowards] <obj1> (id)",
+      "preconditions": [
+        "``character`` is not sitting",
+        "``obj1`` is reachable (not inside some closed container) or ``obj1`` is a room.",
+        "``obj1`` is not grabbed"
+      ],
+      "postconditions": [
+        "character will move at a distance close to the object, making sure it is visible.",
+        "if ``obj1`` is a room, character will move to the center of the room"
+      ],
+      "examples": [
+        "``[walktowards] <kitchen> (1)``",
+        "``[walktowards] <table> (1) :3:``"
+      ],
+      "raw_text": "Walktowards\n-----------\nWalks some distance towards a room or object\n\n:Arguments: 1\n:Modifier: \n:Preconditions:\n   - ``character`` is not sitting\n   - ``obj1`` is reachable (not inside some closed container) or ``obj1`` is a room.\n   - ``obj1`` is not grabbed\n:Postconditions:\n   - character will move at a distance close to the object, making sure it is visible.\n   - if ``obj1`` is a room, character will move to the center of the room\n:Example:\n    - ``[walktowards] <kitchen> (1)``\n    - ``[walktowards] <table> (1) :3:``\n\n\n|br|"
+    },
+    {
+      "display_name": "Walkforward",
+      "name": "walkforward",
+      "category": "navigation",
+      "aliases": [],
+      "args": [],
+      "arity": 0,
+      "template": "[walkforward]",
+      "preconditions": [
+        "``character`` is not sitting"
+      ],
+      "postconditions": [
+        "character will 1 meter forward according to current orientation."
+      ],
+      "examples": [
+        "``[walkforward]``"
+      ],
+      "raw_text": "Walkforward\n-----------\nWalks 1 meter forward.\n\n:Arguments: 0\n:Modifier: \n:Preconditions:\n   - ``character`` is not sitting\n:Postconditions:\n   - character will 1 meter forward according to current orientation.\n:Example:\n    - ``[walkforward]``\n\n\n|br|"
+    },
+    {
+      "display_name": "TurnLeft",
+      "name": "turnleft",
+      "category": "navigation",
+      "aliases": [],
+      "args": [],
+      "arity": 0,
+      "template": "[turnleft]",
+      "preconditions": [
+        "``character`` is not sitting"
+      ],
+      "postconditions": [
+        "character is turned 30 degree counterclockwise"
+      ],
+      "examples": [
+        "``[turnleft]``"
+      ],
+      "raw_text": "TurnLeft\n--------\nTurns 30 degrees left\n\n:Arguments: 0\n:Modifier: \n:Preconditions:\n   - ``character`` is not sitting\n:Postconditions:\n   - character is turned 30 degree counterclockwise\n:Example:\n    - ``[turnleft]``\n\n|br|"
+    },
+    {
+      "display_name": "TurnRight",
+      "name": "turnright",
+      "category": "navigation",
+      "aliases": [],
+      "args": [],
+      "arity": 0,
+      "template": "[turnright]",
+      "preconditions": [
+        "``character`` is not sitting"
+      ],
+      "postconditions": [
+        "character is turned 30 degree clockwise"
+      ],
+      "examples": [
+        "``[turnleft]``"
+      ],
+      "raw_text": "TurnRight\n---------\nTurns 30 degrees right\n\n:Arguments: 0\n:Modifier: \n:Preconditions:\n   - ``character`` is not sitting\n:Postconditions:\n   - character is turned 30 degree clockwise\n:Example:\n    - ``[turnleft]``\n\n|br|"
+    },
+    {
+      "display_name": "Sit",
+      "name": "sit",
+      "category": "posture",
+      "aliases": [],
+      "args": [
+        "obj1"
+      ],
+      "arity": 1,
+      "template": "[sit] <obj1> (id)",
+      "preconditions": [
+        "``character`` is not sitting",
+        "``character`` is close to ``obj1``",
+        "``obj1`` has property ``sittable``",
+        "number of objects on `obj1` must be less than: 'couch': 4, 'bed': 4, 'chair': 1, 'loveseat': 2, 'sofa': 4, 'toilet': 1, 'pianobench': 2, 'bench': 2"
+      ],
+      "postconditions": [
+        "Add directed edges: character sitting `obj1`"
+      ],
+      "examples": [
+        "``[sit] <chair> (1)``"
+      ],
+      "raw_text": "Sit\n--------\nSit on an object\n\n:Arguments: 1\n:Modifier: \n:Preconditions:\n   - ``character`` is not sitting\n   - ``character`` is close to ``obj1``\n   - ``obj1`` has property ``sittable`` \n   - number of objects on `obj1` must be less than: 'couch': 4, 'bed': 4, 'chair': 1, 'loveseat': 2, 'sofa': 4, 'toilet': 1, 'pianobench': 2, 'bench': 2\n:Postconditions:\n   - Add directed edges: character sitting `obj1`\n:Example:\n    - ``[sit] <chair> (1)``\n\n\n|br|"
+    },
+    {
+      "display_name": "StandUp",
+      "name": "standup",
+      "category": "posture",
+      "aliases": [],
+      "args": [],
+      "arity": 0,
+      "template": "[standup]",
+      "preconditions": [
+        "``character`` state is sitting"
+      ],
+      "postconditions": [
+        "``character`` remove state sitting"
+      ],
+      "examples": [
+        "``[standup]``"
+      ],
+      "raw_text": "StandUp\n--------\nStand Up\n\n:Arguments: 0\n:Modifier: \n:Preconditions:\n   - ``character`` state is sitting\n:Postconditions:\n   - ``character`` remove state sitting\n:Example:\n    - ``[standup]``\n\n|br|"
+    },
+    {
+      "display_name": "Grab",
+      "name": "grab",
+      "category": "manipulation",
+      "aliases": [
+        "pick up"
+      ],
+      "args": [
+        "obj1"
+      ],
+      "arity": 1,
+      "template": "[grab] <obj1> (id)",
+      "preconditions": [
+        "``obj1`` property is grabbable except water",
+        "exists edge ``character`` close ``obj1``",
+        "``character`` is close to ``obj1``",
+        "``obj1`` is reachable (not inside some closed container)",
+        "No edge ``character`` ``holds_rh`` any object or no edge ``character`` ``holds_lh`` any_object. Character has at least one free hand."
+      ],
+      "postconditions": [
+        "Add directed edges: character ``holds_rh`` or ``hold_lh``, ``obj1``",
+        "``obj1`` is not anymore on a surface or inside a container"
+      ],
+      "examples": [
+        "``[grab] <apple> (1)``"
+      ],
+      "raw_text": "Grab\n--------\nGrab an object\n\n:Arguments: 1\n:Modifier: \n:Preconditions:\n   - ``obj1`` property is grabbable except water\n   - exists edge ``character`` close ``obj1``\n   - ``character`` is close to ``obj1``\n   - ``obj1`` is reachable (not inside some closed container) \n   - No edge ``character`` ``holds_rh`` any object or no edge ``character`` ``holds_lh`` any_object. Character has at least one free hand.\n:Postconditions:\n   - Add directed edges: character ``holds_rh`` or ``hold_lh``, ``obj1``\n   - ``obj1`` is not anymore on a surface or inside a container\n:Example:\n    - ``[grab] <apple> (1)``\n\n\n|br|"
+    },
+    {
+      "display_name": "Open",
+      "name": "open",
+      "category": "manipulation",
+      "aliases": [],
+      "args": [
+        "obj1"
+      ],
+      "arity": 1,
+      "template": "[open] <obj1> (id)",
+      "preconditions": [
+        "``obj1`` property is ``opennable`` and state is ``closed``.",
+        "``character`` is close to ``obj1``",
+        "``obj1`` is reachable (not inside some closed container)",
+        "No edge ``character`` ``holds_rh`` any object or no edge ``character`` ``holds_lh`` any_object. Character has at least one free hand."
+      ],
+      "postconditions": [
+        "``obj1`` state is ``open``"
+      ],
+      "examples": [
+        "``[open] <fridge> (1)``"
+      ],
+      "raw_text": "Open\n--------\nOpen an object\n\n:Arguments: 1\n:Modifier: \n:Preconditions:\n   - ``obj1`` property is ``opennable`` and state is ``closed``.\n   - ``character`` is close to ``obj1``\n   - ``obj1`` is reachable (not inside some closed container) \n   - No edge ``character`` ``holds_rh`` any object or no edge ``character`` ``holds_lh`` any_object. Character has at least one free hand.\n:Postconditions:\n   - ``obj1`` state is ``open``\n:Example:\n    - ``[open] <fridge> (1)``\n\n|br|"
+    },
+    {
+      "display_name": "Close",
+      "name": "close",
+      "category": "manipulation",
+      "aliases": [],
+      "args": [
+        "obj1"
+      ],
+      "arity": 1,
+      "template": "[close] <obj1> (id)",
+      "preconditions": [
+        "``obj1`` property is ``opennable`` and state is ``open``.",
+        "``character`` is close to ``obj1``",
+        "``obj1`` is reachable (not inside some closed container)",
+        "No edge ``character`` ``holds_rh`` any object or no edge ``character`` ``holds_lh`` any_object. Character has at least one free hand."
+      ],
+      "postconditions": [
+        "``obj1`` state is ``closed``."
+      ],
+      "examples": [
+        "``[close] <fridge> (1)``"
+      ],
+      "raw_text": "Close\n--------\nClose an object\n\n:Arguments: 1\n:Modifier: \n:Preconditions:\n   - ``obj1`` property is ``opennable`` and state is ``open``.\n   - ``character`` is close to ``obj1``\n   - ``obj1`` is reachable (not inside some closed container) \n   - No edge ``character`` ``holds_rh`` any object or no edge ``character`` ``holds_lh`` any_object. Character has at least one free hand.\n:Postconditions:\n   - ``obj1`` state is ``closed``.\n:Example:\n    - ``[close] <fridge> (1)``\n\n\n|br|"
+    },
+    {
+      "display_name": "Put",
+      "name": "put",
+      "category": "manipulation",
+      "aliases": [
+        "putback"
+      ],
+      "args": [
+        "obj1",
+        "obj2"
+      ],
+      "arity": 2,
+      "template": "[put] <obj1> (id) <obj2> (id)",
+      "preconditions": [
+        "exists edge character ``holds_lh`` ``obj1`` or character ``holds_rh`` ``obj1``",
+        "exists edge ``character`` close ``obj2``"
+      ],
+      "postconditions": [
+        "remove directed edges: character ``holds_lh`` ``obj1`` or character ``holds_rh`` ``obj1``",
+        "add directed edges: ``obj1`` ``on`` ``obj2``"
+      ],
+      "examples": [
+        "``[putback] <apple> (1) <table> (1)``"
+      ],
+      "raw_text": "Put\n--------\nPut an object on some other object\n\n:Arguments: 2\n:Modifier: \n:Preconditions:\n   - exists edge character ``holds_lh`` ``obj1`` or character ``holds_rh`` ``obj1``\n   - exists edge ``character`` close ``obj2``\n:Postconditions:\n   - remove directed edges: character ``holds_lh`` ``obj1`` or character ``holds_rh`` ``obj1``\n   - add directed edges: ``obj1`` ``on`` ``obj2``\n\n:Example:\n    - ``[putback] <apple> (1) <table> (1)``\n\n|br|"
+    },
+    {
+      "display_name": "PutIn",
+      "name": "putin",
+      "category": "manipulation",
+      "aliases": [],
+      "args": [
+        "obj1",
+        "obj2"
+      ],
+      "arity": 2,
+      "template": "[putin] <obj1> (id) <obj2> (id)",
+      "preconditions": [
+        "exists edge character ``holds_lh`` ``obj1`` or character ``holds_rh`` ``obj1``",
+        "exists edge ``character`` close ``obj2``",
+        "``obj2`` is not ``closed``"
+      ],
+      "postconditions": [
+        "remove directed edges: character ``holds_lh`` ``obj1`` or character ``holds_rh`` ``obj1``",
+        "add directed edges: ``obj1`` ``inside`` ``obj2``"
+      ],
+      "examples": [
+        "``[putin] <apple> (1) <fridge> (1)``"
+      ],
+      "raw_text": "PutIn\n--------\nPut an object inside some other object\n\n:Arguments: 2\n:Modifier: \n:Preconditions:\n   - exists edge character ``holds_lh`` ``obj1`` or character ``holds_rh`` ``obj1``\n   - exists edge ``character`` close ``obj2``\n   - ``obj2`` is not ``closed``\n:Postconditions:\n   - remove directed edges: character ``holds_lh`` ``obj1`` or character ``holds_rh`` ``obj1``\n   - add directed edges: ``obj1`` ``inside`` ``obj2``\n\n:Example:\n    - ``[putin] <apple> (1) <fridge> (1)``\n\n\n\n|br|"
+    },
+    {
+      "display_name": "SwitchOn",
+      "name": "switchon",
+      "category": "state_change",
+      "aliases": [],
+      "args": [
+        "obj1"
+      ],
+      "arity": 1,
+      "template": "[switchon] <obj1> (id)",
+      "preconditions": [
+        "``obj1`` has property ``switch``",
+        "``obj1`` state is ``off``",
+        "exists edge ``character`` close ``obj1``"
+      ],
+      "postconditions": [
+        "``obj1`` state is ``on``"
+      ],
+      "examples": [
+        "``[switchon] <stove> (1)``"
+      ],
+      "raw_text": "SwitchOn\n--------\nTurn an object on \n\n:Arguments: 1\n:Modifier: \n:Preconditions:\n   - ``obj1`` has property ``switch`` \n   - ``obj1`` state is ``off`` \n   - exists edge ``character`` close ``obj1``\n:Postconditions:\n   - ``obj1`` state is ``on``\n\n:Example:\n    - ``[switchon] <stove> (1)``\n\n|br|"
+    },
+    {
+      "display_name": "SwitchOff",
+      "name": "switchoff",
+      "category": "state_change",
+      "aliases": [],
+      "args": [
+        "obj1"
+      ],
+      "arity": 1,
+      "template": "[switchoff] <obj1> (id)",
+      "preconditions": [
+        "``obj1`` has property ``switch``",
+        "``obj1`` state is ``on``",
+        "exists edge ``character`` close ``obj1``"
+      ],
+      "postconditions": [
+        "``obj1`` state is ``off``"
+      ],
+      "examples": [
+        "``[switchoff] <stove> (1)``"
+      ],
+      "raw_text": "SwitchOff\n---------\nTurn an object off\n\n:Arguments: 1\n:Modifier: \n:Preconditions:\n   - ``obj1`` has property ``switch`` \n   - ``obj1`` state is ``on`` \n   - exists edge ``character`` close ``obj1``\n:Postconditions:\n   - ``obj1`` state is ``off``\n\n:Example:\n    - ``[switchoff] <stove> (1)``\n\n\n|br|"
+    },
+    {
+      "display_name": "Drink",
+      "name": "drink",
+      "category": "interaction",
+      "aliases": [],
+      "args": [
+        "obj1"
+      ],
+      "arity": 1,
+      "template": "[drink] <obj1> (id)",
+      "preconditions": [
+        "``obj1`` property is drinkable or recipient",
+        "exists edge ``character`` close ``obj1``"
+      ],
+      "postconditions": [],
+      "examples": [
+        "``[drink] <waterglass> (1)``"
+      ],
+      "raw_text": "Drink\n---------\nDrink from an object\n\n:Arguments: 1\n:Modifier: \n:Preconditions:\n   - ``obj1`` property is drinkable or recipient\n   - exists edge ``character`` close ``obj1``\n:Postconditions:\n\n:Example:\n    - ``[drink] <waterglass> (1)``\n\n\n|br|"
+    },
+    {
+      "display_name": "Touch",
+      "name": "touch",
+      "category": "interaction",
+      "aliases": [],
+      "args": [
+        "obj1"
+      ],
+      "arity": 1,
+      "template": "[touch] <obj1> (id)",
+      "preconditions": [
+        "``character`` is close to ``obj1``",
+        "``obj1`` is reachable (not inside some closed container)"
+      ],
+      "postconditions": [],
+      "examples": [
+        "``[touch] <stove> (1)``"
+      ],
+      "raw_text": "Touch\n---------\nTouch an object\n\n:Arguments: 1\n:Modifier: \n:Preconditions:\n   - ``character`` is close to ``obj1``\n   - ``obj1`` is reachable (not inside some closed container) \n:Postconditions:\n\n:Example:\n    - ``[touch] <stove> (1)``\n\n|br|"
+    },
+    {
+      "display_name": "LookAt",
+      "name": "lookat",
+      "category": "interaction",
+      "aliases": [],
+      "args": [
+        "obj1"
+      ],
+      "arity": 1,
+      "template": "[lookat] <obj1> (id)",
+      "preconditions": [
+        "``character`` is facing ``obj1``",
+        "``obj1`` is reachable (not inside some closed container)"
+      ],
+      "postconditions": [],
+      "examples": [
+        "``[lookat] <stove> (1)`` .. |br| raw:: html <br>"
+      ],
+      "raw_text": "LookAt\n---------\nLook at an object\n\n:Arguments: 1\n:Modifier: \n:Preconditions:\n   - ``character`` is facing ``obj1``\n   - ``obj1`` is reachable (not inside some closed container) \n:Postconditions:\n\n:Example:\n    - ``[lookat] <stove> (1)``\n\n\n.. |br| raw:: html\n\n      <br>"
+    }
+  ]
+}

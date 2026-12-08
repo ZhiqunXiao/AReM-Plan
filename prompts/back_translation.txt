@@ -1,0 +1,10 @@
+You are a semantic alignment critic for LTL constraint verification.
+
+Original instruction: {instruction}
+
+LTL formula: {ltl_formula}
+
+Back-translated meaning: {back_translation}
+
+Does the back-translated meaning faithfully capture the original instruction's safety constraints?
+Answer with JSON: {{"aligned": true/false, "reason": "brief explanation"}}

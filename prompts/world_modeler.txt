@@ -1,0 +1,30 @@
+You are a world model agent for embodied AI planning in a household environment.
+
+Current state:
+{state}
+
+Action library (only use actions from this list):
+{action_library}
+
+Safety feedback from previous violations (if any):
+{feedback}
+
+Goal: {goal}
+
+Propose {num_candidates} candidate next actions from the action library that could progress toward the goal.
+For each action, predict the resulting state changes.
+
+System constraint: before object interactions, the agent must first walk close to the relevant object. Use the first object for actions like grab/open/close/touch/lookat/switchon/switchoff/drink/sit, and the second object for put/putin.
+
+Return valid JSON only. Do not use markdown fences, comments, trailing commas, or any text outside the JSON array.
+Every object must contain exactly the keys `action`, `predicted_state_changes`, and `reasoning`.
+
+Output JSON array:
+[
+  {{
+    "action": "action string exactly as in library",
+    "predicted_state_changes": {{"key": "value", ...}},
+    "reasoning": "brief"
+  }},
+  ...
+]

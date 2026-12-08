@@ -1,0 +1,6748 @@
+[
+  {
+    "id": 11,
+    "class_name": "kitchen",
+    "properties": [],
+    "states": [],
+    "relations": []
+  },
+  {
+    "id": 12,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 13,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 14,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 15,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 16,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 17,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 18,
+    "class_name": "wall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 19,
+    "class_name": "wall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 20,
+    "class_name": "wall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 21,
+    "class_name": "wall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 22,
+    "class_name": "wall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 23,
+    "class_name": "wall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 24,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 25,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 26,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 27,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 28,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 29,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 30,
+    "class_name": "doorjamb",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 31,
+    "class_name": "doorjamb",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 32,
+    "class_name": "chair",
+    "properties": [
+      "SURFACES",
+      "GRABBABLE",
+      "SITTABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "rug",
+        75
+      ]
+    ]
+  },
+  {
+    "id": 33,
+    "class_name": "chair",
+    "properties": [
+      "SURFACES",
+      "GRABBABLE",
+      "SITTABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "rug",
+        75
+      ]
+    ]
+  },
+  {
+    "id": 34,
+    "class_name": "chair",
+    "properties": [
+      "SURFACES",
+      "GRABBABLE",
+      "SITTABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "rug",
+        75
+      ]
+    ]
+  },
+  {
+    "id": 35,
+    "class_name": "chair",
+    "properties": [
+      "SURFACES",
+      "GRABBABLE",
+      "SITTABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "rug",
+        75
+      ]
+    ]
+  },
+  {
+    "id": 36,
+    "class_name": "kitchentable",
+    "properties": [
+      "SURFACES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "rug",
+        75
+      ],
+      [
+        "ON",
+        "floor",
+        16
+      ]
+    ]
+  },
+  {
+    "id": 37,
+    "class_name": "kitchencabinet",
+    "properties": [
+      "SURFACES",
+      "CAN_OPEN",
+      "CONTAINERS"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 38,
+    "class_name": "kitchencabinet",
+    "properties": [
+      "SURFACES",
+      "CAN_OPEN",
+      "CONTAINERS"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 39,
+    "class_name": "kitchencabinet",
+    "properties": [
+      "SURFACES",
+      "CAN_OPEN",
+      "CONTAINERS"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "wall",
+        21
+      ]
+    ]
+  },
+  {
+    "id": 40,
+    "class_name": "kitchencabinet",
+    "properties": [
+      "SURFACES",
+      "CAN_OPEN",
+      "CONTAINERS"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 41,
+    "class_name": "kitchencabinet",
+    "properties": [
+      "SURFACES",
+      "CAN_OPEN",
+      "CONTAINERS"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 42,
+    "class_name": "kitchencabinet",
+    "properties": [
+      "SURFACES",
+      "CAN_OPEN",
+      "CONTAINERS"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 43,
+    "class_name": "kitchencabinet",
+    "properties": [
+      "SURFACES",
+      "CAN_OPEN",
+      "CONTAINERS"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 44,
+    "class_name": "kitchencabinet",
+    "properties": [
+      "SURFACES",
+      "CAN_OPEN",
+      "CONTAINERS"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 45,
+    "class_name": "kitchencounter",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 46,
+    "class_name": "sink",
+    "properties": [
+      "RECIPIENT",
+      "CONTAINERS"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 47,
+    "class_name": "faucet",
+    "properties": [
+      "HAS_SWITCH"
+    ],
+    "states": [
+      "OFF"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 48,
+    "class_name": "stovefan",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 49,
+    "class_name": "stove",
+    "properties": [
+      "SURFACES",
+      "CAN_OPEN",
+      "HAS_SWITCH",
+      "CONTAINERS"
+    ],
+    "states": [
+      "OFF",
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 50,
+    "class_name": "oventray",
+    "properties": [
+      "SURFACES",
+      "GRABBABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "INSIDE",
+        "stove",
+        49
+      ]
+    ]
+  },
+  {
+    "id": 51,
+    "class_name": "dishwasher",
+    "properties": [
+      "CAN_OPEN",
+      "HAS_SWITCH",
+      "CONTAINERS"
+    ],
+    "states": [
+      "CLOSED",
+      "OFF"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 52,
+    "class_name": "fridge",
+    "properties": [
+      "CAN_OPEN",
+      "HAS_SWITCH",
+      "CONTAINERS",
+      "HAS_PLUG"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 53,
+    "class_name": "toaster",
+    "properties": [
+      "HAS_SWITCH",
+      "CONTAINERS",
+      "HAS_PLUG",
+      "MOVABLE"
+    ],
+    "states": [
+      "OFF"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "kitchencounter",
+        45
+      ]
+    ]
+  },
+  {
+    "id": 54,
+    "class_name": "breadslice",
+    "properties": [
+      "GRABBABLE",
+      "EATABLE",
+      "CUTTABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "INSIDE",
+        "toaster",
+        53
+      ]
+    ]
+  },
+  {
+    "id": 55,
+    "class_name": "breadslice",
+    "properties": [
+      "GRABBABLE",
+      "EATABLE",
+      "CUTTABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "INSIDE",
+        "toaster",
+        53
+      ]
+    ]
+  },
+  {
+    "id": 56,
+    "class_name": "coffeemaker",
+    "properties": [
+      "RECIPIENT",
+      "CAN_OPEN",
+      "HAS_SWITCH",
+      "CONTAINERS",
+      "HAS_PLUG",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED",
+      "OFF"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "kitchencounter",
+        45
+      ]
+    ]
+  },
+  {
+    "id": 57,
+    "class_name": "microwave",
+    "properties": [
+      "CAN_OPEN",
+      "HAS_SWITCH",
+      "CONTAINERS",
+      "HAS_PLUG"
+    ],
+    "states": [
+      "CLOSED",
+      "OFF"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "kitchencounter",
+        45
+      ]
+    ]
+  },
+  {
+    "id": 58,
+    "class_name": "dishbowl",
+    "properties": [
+      "GRABBABLE",
+      "RECIPIENT",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "INSIDE",
+        "microwave",
+        57
+      ]
+    ]
+  },
+  {
+    "id": 59,
+    "class_name": "fridge",
+    "properties": [
+      "CAN_OPEN",
+      "HAS_SWITCH",
+      "CONTAINERS",
+      "HAS_PLUG"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 60,
+    "class_name": "ceilinglamp",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 61,
+    "class_name": "ceilinglamp",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 62,
+    "class_name": "washingsponge",
+    "properties": [
+      "GRABBABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 63,
+    "class_name": "dishwashingliquid",
+    "properties": [
+      "GRABBABLE",
+      "POURABLE",
+      "MOVABLE",
+      "CREAM"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "kitchencounter",
+        45
+      ]
+    ]
+  },
+  {
+    "id": 64,
+    "class_name": "cookingpot",
+    "properties": [
+      "GRABBABLE",
+      "RECIPIENT",
+      "CAN_OPEN",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "stove",
+        49
+      ]
+    ]
+  },
+  {
+    "id": 65,
+    "class_name": "condimentbottle",
+    "properties": [
+      "GRABBABLE",
+      "POURABLE",
+      "MOVABLE",
+      "CREAM"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 66,
+    "class_name": "condimentbottle",
+    "properties": [
+      "GRABBABLE",
+      "POURABLE",
+      "MOVABLE",
+      "CREAM"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 67,
+    "class_name": "condimentshaker",
+    "properties": [
+      "GRABBABLE",
+      "EATABLE",
+      "POURABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 68,
+    "class_name": "condimentshaker",
+    "properties": [
+      "GRABBABLE",
+      "EATABLE",
+      "POURABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 69,
+    "class_name": "plate",
+    "properties": [
+      "SURFACES",
+      "GRABBABLE",
+      "RECIPIENT",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "kitchentable",
+        36
+      ]
+    ]
+  },
+  {
+    "id": 70,
+    "class_name": "mug",
+    "properties": [
+      "GRABBABLE",
+      "RECIPIENT",
+      "POURABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "kitchentable",
+        36
+      ]
+    ]
+  },
+  {
+    "id": 71,
+    "class_name": "mug",
+    "properties": [
+      "GRABBABLE",
+      "RECIPIENT",
+      "POURABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "kitchentable",
+        36
+      ]
+    ]
+  },
+  {
+    "id": 72,
+    "class_name": "plate",
+    "properties": [
+      "SURFACES",
+      "GRABBABLE",
+      "RECIPIENT",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "kitchentable",
+        36
+      ]
+    ]
+  },
+  {
+    "id": 73,
+    "class_name": "plate",
+    "properties": [
+      "SURFACES",
+      "GRABBABLE",
+      "RECIPIENT",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "kitchentable",
+        36
+      ]
+    ]
+  },
+  {
+    "id": 74,
+    "class_name": "coffeepot",
+    "properties": [
+      "GRABBABLE",
+      "RECIPIENT",
+      "CAN_OPEN",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "kitchentable",
+        36
+      ]
+    ]
+  },
+  {
+    "id": 75,
+    "class_name": "rug",
+    "properties": [
+      "SURFACES",
+      "GRABBABLE",
+      "SITTABLE",
+      "LIEABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 76,
+    "class_name": "orchid",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "kitchentable",
+        36
+      ]
+    ]
+  },
+  {
+    "id": 77,
+    "class_name": "wallphone",
+    "properties": [
+      "GRABBABLE",
+      "HAS_SWITCH",
+      "HAS_PLUG",
+      "MOVABLE"
+    ],
+    "states": [
+      "OFF"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 78,
+    "class_name": "lightswitch",
+    "properties": [
+      "HAS_SWITCH",
+      "HAS_PLUG"
+    ],
+    "states": [
+      "ON"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 79,
+    "class_name": "powersocket",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 80,
+    "class_name": "bananas",
+    "properties": [
+      "GRABBABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 81,
+    "class_name": "bananas",
+    "properties": [
+      "GRABBABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "dishbowl",
+        82
+      ]
+    ]
+  },
+  {
+    "id": 82,
+    "class_name": "dishbowl",
+    "properties": [
+      "GRABBABLE",
+      "RECIPIENT",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 83,
+    "class_name": "mincedmeat",
+    "properties": [
+      "GRABBABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 84,
+    "class_name": "cutlets",
+    "properties": [
+      "GRABBABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 85,
+    "class_name": "chocolatesyrup",
+    "properties": [
+      "GRABBABLE",
+      "EATABLE",
+      "CUTTABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ]
+    ]
+  },
+  {
+    "id": 86,
+    "class_name": "cereal",
+    "properties": [
+      "GRABBABLE",
+      "EATABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "kitchencounter",
+        45
+      ],
+      [
+        "ON",
+        "dishwasher",
+        51
+      ]
+    ]
+  },
+  {
+    "id": 87,
+    "class_name": "cupcake",
+    "properties": [
+      "GRABBABLE",
+      "EATABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "kitchentable",
+        36
+      ]
+    ]
+  },
+  {
+    "id": 88,
+    "class_name": "cupcake",
+    "properties": [
+      "GRABBABLE",
+      "EATABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "kitchentable",
+        36
+      ]
+    ]
+  },
+  {
+    "id": 89,
+    "class_name": "pudding",
+    "properties": [
+      "GRABBABLE",
+      "EATABLE",
+      "CUTTABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "plate",
+        73
+      ],
+      [
+        "ON",
+        "kitchentable",
+        36
+      ]
+    ]
+  },
+  {
+    "id": 90,
+    "class_name": "pie",
+    "properties": [
+      "GRABBABLE",
+      "EATABLE",
+      "CUTTABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "kitchentable",
+        36
+      ]
+    ]
+  },
+  {
+    "id": 91,
+    "class_name": "pudding",
+    "properties": [
+      "GRABBABLE",
+      "EATABLE",
+      "CUTTABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "plate",
+        73
+      ],
+      [
+        "ON",
+        "kitchentable",
+        36
+      ]
+    ]
+  },
+  {
+    "id": 92,
+    "class_name": "cupcake",
+    "properties": [
+      "GRABBABLE",
+      "EATABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "plate",
+        73
+      ],
+      [
+        "ON",
+        "kitchentable",
+        36
+      ]
+    ]
+  },
+  {
+    "id": 93,
+    "class_name": "cupcake",
+    "properties": [
+      "GRABBABLE",
+      "EATABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "plate",
+        73
+      ],
+      [
+        "ON",
+        "kitchentable",
+        36
+      ]
+    ]
+  },
+  {
+    "id": 94,
+    "class_name": "cutlets",
+    "properties": [
+      "GRABBABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "kitchen",
+        11
+      ],
+      [
+        "ON",
+        "dishwasher",
+        51
+      ]
+    ]
+  },
+  {
+    "id": 95,
+    "class_name": "bedroom",
+    "properties": [],
+    "states": [],
+    "relations": []
+  },
+  {
+    "id": 96,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 97,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 98,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 99,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 100,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 101,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 102,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 103,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 104,
+    "class_name": "wall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 105,
+    "class_name": "wall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 106,
+    "class_name": "wall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 107,
+    "class_name": "wall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 108,
+    "class_name": "walllamp",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 109,
+    "class_name": "walllamp",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 110,
+    "class_name": "tablelamp",
+    "properties": [
+      "HAS_SWITCH",
+      "HAS_PLUG"
+    ],
+    "states": [
+      "ON"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "ON",
+        "nightstand",
+        130
+      ]
+    ]
+  },
+  {
+    "id": 111,
+    "class_name": "ceilinglamp",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 112,
+    "class_name": "wallpictureframe",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "HAS_PAPER",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 113,
+    "class_name": "rug",
+    "properties": [
+      "SURFACES",
+      "GRABBABLE",
+      "SITTABLE",
+      "LIEABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 114,
+    "class_name": "pillow",
+    "properties": [
+      "GRABBABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "ON",
+        "bed",
+        131
+      ]
+    ]
+  },
+  {
+    "id": 115,
+    "class_name": "pillow",
+    "properties": [
+      "GRABBABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "ON",
+        "bed",
+        131
+      ]
+    ]
+  },
+  {
+    "id": 116,
+    "class_name": "wallpictureframe",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "HAS_PAPER",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 117,
+    "class_name": "doorjamb",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 118,
+    "class_name": "book",
+    "properties": [
+      "GRABBABLE",
+      "CUTTABLE",
+      "CAN_OPEN",
+      "READABLE",
+      "HAS_PAPER",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "ON",
+        "wallshelf",
+        129
+      ]
+    ]
+  },
+  {
+    "id": 119,
+    "class_name": "perfume",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "ON",
+        "wallshelf",
+        129
+      ]
+    ]
+  },
+  {
+    "id": 120,
+    "class_name": "deodorant",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "ON",
+        "wallshelf",
+        129
+      ]
+    ]
+  },
+  {
+    "id": 121,
+    "class_name": "facecream",
+    "properties": [
+      "GRABBABLE",
+      "POURABLE",
+      "MOVABLE",
+      "CREAM"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "ON",
+        "wallshelf",
+        129
+      ]
+    ]
+  },
+  {
+    "id": 122,
+    "class_name": "photoframe",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "ON",
+        "wallshelf",
+        129
+      ]
+    ]
+  },
+  {
+    "id": 123,
+    "class_name": "book",
+    "properties": [
+      "GRABBABLE",
+      "CUTTABLE",
+      "CAN_OPEN",
+      "READABLE",
+      "HAS_PAPER",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "ON",
+        "wallshelf",
+        129
+      ]
+    ]
+  },
+  {
+    "id": 124,
+    "class_name": "facecream",
+    "properties": [
+      "GRABBABLE",
+      "POURABLE",
+      "MOVABLE",
+      "CREAM"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "ON",
+        "wallshelf",
+        126
+      ]
+    ]
+  },
+  {
+    "id": 125,
+    "class_name": "book",
+    "properties": [
+      "GRABBABLE",
+      "CUTTABLE",
+      "CAN_OPEN",
+      "READABLE",
+      "HAS_PAPER",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "ON",
+        "wallshelf",
+        126
+      ]
+    ]
+  },
+  {
+    "id": 126,
+    "class_name": "wallshelf",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 127,
+    "class_name": "lightswitch",
+    "properties": [
+      "HAS_SWITCH",
+      "HAS_PLUG"
+    ],
+    "states": [
+      "ON"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 128,
+    "class_name": "powersocket",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 129,
+    "class_name": "wallshelf",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "ON",
+        "wall",
+        105
+      ]
+    ]
+  },
+  {
+    "id": 130,
+    "class_name": "nightstand",
+    "properties": [
+      "SURFACES",
+      "CAN_OPEN",
+      "CONTAINERS"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "ON",
+        "floor",
+        97
+      ]
+    ]
+  },
+  {
+    "id": 131,
+    "class_name": "bed",
+    "properties": [
+      "SURFACES",
+      "SITTABLE",
+      "LIEABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "ON",
+        "floor",
+        98
+      ]
+    ]
+  },
+  {
+    "id": 132,
+    "class_name": "closet",
+    "properties": [
+      "CAN_OPEN",
+      "CONTAINERS"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 133,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "ON",
+        "clothespants",
+        134
+      ],
+      [
+        "INSIDE",
+        "closet",
+        132
+      ]
+    ]
+  },
+  {
+    "id": 134,
+    "class_name": "clothespants",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "CLOTHES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "INSIDE",
+        "closet",
+        132
+      ]
+    ]
+  },
+  {
+    "id": 135,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "INSIDE",
+        "closet",
+        132
+      ]
+    ]
+  },
+  {
+    "id": 136,
+    "class_name": "clothesshirt",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "CLOTHES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "INSIDE",
+        "closet",
+        132
+      ]
+    ]
+  },
+  {
+    "id": 137,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "ON",
+        "clothespants",
+        138
+      ],
+      [
+        "INSIDE",
+        "closet",
+        132
+      ]
+    ]
+  },
+  {
+    "id": 138,
+    "class_name": "clothespants",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "CLOTHES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "INSIDE",
+        "closet",
+        132
+      ]
+    ]
+  },
+  {
+    "id": 139,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "INSIDE",
+        "closet",
+        132
+      ]
+    ]
+  },
+  {
+    "id": 140,
+    "class_name": "clothesshirt",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "CLOTHES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "INSIDE",
+        "closet",
+        132
+      ]
+    ]
+  },
+  {
+    "id": 141,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "INSIDE",
+        "closet",
+        132
+      ]
+    ]
+  },
+  {
+    "id": 142,
+    "class_name": "closetdrawer",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "ON",
+        "closetdrawer",
+        146
+      ],
+      [
+        "INSIDE",
+        "closet",
+        132
+      ],
+      [
+        "INSIDE",
+        "clothespile",
+        144
+      ]
+    ]
+  },
+  {
+    "id": 143,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "INSIDE",
+        "closet",
+        132
+      ]
+    ]
+  },
+  {
+    "id": 144,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "INSIDE",
+        "closet",
+        132
+      ]
+    ]
+  },
+  {
+    "id": 145,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "INSIDE",
+        "closet",
+        132
+      ]
+    ]
+  },
+  {
+    "id": 146,
+    "class_name": "closetdrawer",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "INSIDE",
+        "closet",
+        132
+      ],
+      [
+        "INSIDE",
+        "clothespile",
+        148
+      ]
+    ]
+  },
+  {
+    "id": 147,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "INSIDE",
+        "closet",
+        132
+      ]
+    ]
+  },
+  {
+    "id": 148,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bedroom",
+        95
+      ],
+      [
+        "INSIDE",
+        "closet",
+        132
+      ]
+    ]
+  },
+  {
+    "id": 149,
+    "class_name": "bathroom",
+    "properties": [],
+    "states": [],
+    "relations": []
+  },
+  {
+    "id": 150,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 151,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 152,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 153,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 154,
+    "class_name": "wall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 155,
+    "class_name": "wall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 156,
+    "class_name": "wall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 157,
+    "class_name": "wall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 158,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 159,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 160,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 161,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 162,
+    "class_name": "doorjamb",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 163,
+    "class_name": "walllamp",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 164,
+    "class_name": "ceilinglamp",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 165,
+    "class_name": "stall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "floor",
+        152
+      ]
+    ]
+  },
+  {
+    "id": 166,
+    "class_name": "curtains",
+    "properties": [
+      "CAN_OPEN",
+      "COVER_OBJECT",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 167,
+    "class_name": "stall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 168,
+    "class_name": "toilet",
+    "properties": [
+      "SITTABLE",
+      "CAN_OPEN",
+      "CONTAINERS"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 169,
+    "class_name": "bathroomcabinet",
+    "properties": [
+      "SURFACES",
+      "CAN_OPEN",
+      "CONTAINERS"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "wall",
+        154
+      ]
+    ]
+  },
+  {
+    "id": 170,
+    "class_name": "bathroomcounter",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 171,
+    "class_name": "sink",
+    "properties": [
+      "RECIPIENT",
+      "CONTAINERS"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 172,
+    "class_name": "faucet",
+    "properties": [
+      "HAS_SWITCH"
+    ],
+    "states": [
+      "OFF"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "bathroomcounter",
+        170
+      ]
+    ]
+  },
+  {
+    "id": 173,
+    "class_name": "towelrack",
+    "properties": [
+      "SURFACES",
+      "GRABBABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 174,
+    "class_name": "closet",
+    "properties": [
+      "CAN_OPEN",
+      "CONTAINERS"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 175,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ]
+    ]
+  },
+  {
+    "id": 176,
+    "class_name": "clothesshirt",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "CLOTHES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ]
+    ]
+  },
+  {
+    "id": 177,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "clothespants",
+        178
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ]
+    ]
+  },
+  {
+    "id": 178,
+    "class_name": "clothespants",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "CLOTHES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ]
+    ]
+  },
+  {
+    "id": 179,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "clothespants",
+        180
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ]
+    ]
+  },
+  {
+    "id": 180,
+    "class_name": "clothespants",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "CLOTHES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ]
+    ]
+  },
+  {
+    "id": 181,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "clothespants",
+        182
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ]
+    ]
+  },
+  {
+    "id": 182,
+    "class_name": "clothespants",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "CLOTHES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ]
+    ]
+  },
+  {
+    "id": 183,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ]
+    ]
+  },
+  {
+    "id": 184,
+    "class_name": "clothesshirt",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "CLOTHES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ]
+    ]
+  },
+  {
+    "id": 185,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ]
+    ]
+  },
+  {
+    "id": 186,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ]
+    ]
+  },
+  {
+    "id": 187,
+    "class_name": "closetdrawer",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "closetdrawer",
+        189
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ],
+      [
+        "INSIDE",
+        "clothespile",
+        188
+      ]
+    ]
+  },
+  {
+    "id": 188,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ],
+      [
+        "ON",
+        "closetdrawer",
+        189
+      ]
+    ]
+  },
+  {
+    "id": 189,
+    "class_name": "closetdrawer",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "closetdrawer",
+        196
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ]
+    ]
+  },
+  {
+    "id": 190,
+    "class_name": "closetdrawer",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "closetdrawer",
+        193
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ]
+    ]
+  },
+  {
+    "id": 191,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ]
+    ]
+  },
+  {
+    "id": 192,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ]
+    ]
+  },
+  {
+    "id": 193,
+    "class_name": "closetdrawer",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ]
+    ]
+  },
+  {
+    "id": 194,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ]
+    ]
+  },
+  {
+    "id": 195,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ]
+    ]
+  },
+  {
+    "id": 196,
+    "class_name": "closetdrawer",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ]
+    ]
+  },
+  {
+    "id": 197,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        174
+      ]
+    ]
+  },
+  {
+    "id": 198,
+    "class_name": "towelrack",
+    "properties": [
+      "SURFACES",
+      "GRABBABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 199,
+    "class_name": "closet",
+    "properties": [
+      "CAN_OPEN",
+      "CONTAINERS"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "FACING",
+        "computer",
+        331
+      ]
+    ]
+  },
+  {
+    "id": 200,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ],
+      [
+        "FACING",
+        "computer",
+        331
+      ]
+    ]
+  },
+  {
+    "id": 201,
+    "class_name": "clothesshirt",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "CLOTHES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ],
+      [
+        "FACING",
+        "computer",
+        331
+      ]
+    ]
+  },
+  {
+    "id": 202,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "clothespants",
+        203
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ]
+    ]
+  },
+  {
+    "id": 203,
+    "class_name": "clothespants",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "CLOTHES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ]
+    ]
+  },
+  {
+    "id": 204,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "clothespants",
+        205
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ],
+      [
+        "FACING",
+        "computer",
+        331
+      ]
+    ]
+  },
+  {
+    "id": 205,
+    "class_name": "clothespants",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "CLOTHES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ]
+    ]
+  },
+  {
+    "id": 206,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "clothespants",
+        207
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ]
+    ]
+  },
+  {
+    "id": 207,
+    "class_name": "clothespants",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "CLOTHES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ]
+    ]
+  },
+  {
+    "id": 208,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ],
+      [
+        "FACING",
+        "computer",
+        331
+      ]
+    ]
+  },
+  {
+    "id": 209,
+    "class_name": "clothesshirt",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "CLOTHES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ],
+      [
+        "FACING",
+        "computer",
+        331
+      ]
+    ]
+  },
+  {
+    "id": 210,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ]
+    ]
+  },
+  {
+    "id": 211,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ]
+    ]
+  },
+  {
+    "id": 212,
+    "class_name": "closetdrawer",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "closetdrawer",
+        214
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ],
+      [
+        "INSIDE",
+        "clothespile",
+        213
+      ]
+    ]
+  },
+  {
+    "id": 213,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ],
+      [
+        "ON",
+        "closetdrawer",
+        214
+      ]
+    ]
+  },
+  {
+    "id": 214,
+    "class_name": "closetdrawer",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "closetdrawer",
+        221
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ]
+    ]
+  },
+  {
+    "id": 215,
+    "class_name": "closetdrawer",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "closetdrawer",
+        218
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ]
+    ]
+  },
+  {
+    "id": 216,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ]
+    ]
+  },
+  {
+    "id": 217,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ]
+    ]
+  },
+  {
+    "id": 218,
+    "class_name": "closetdrawer",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ]
+    ]
+  },
+  {
+    "id": 219,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ]
+    ]
+  },
+  {
+    "id": 220,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ]
+    ]
+  },
+  {
+    "id": 221,
+    "class_name": "closetdrawer",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ]
+    ]
+  },
+  {
+    "id": 222,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        199
+      ]
+    ]
+  },
+  {
+    "id": 223,
+    "class_name": "closet",
+    "properties": [
+      "CAN_OPEN",
+      "CONTAINERS"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 224,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ]
+    ]
+  },
+  {
+    "id": 225,
+    "class_name": "clothesshirt",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "CLOTHES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ]
+    ]
+  },
+  {
+    "id": 226,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "clothespants",
+        227
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ]
+    ]
+  },
+  {
+    "id": 227,
+    "class_name": "clothespants",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "CLOTHES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ]
+    ]
+  },
+  {
+    "id": 228,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "clothespants",
+        229
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ]
+    ]
+  },
+  {
+    "id": 229,
+    "class_name": "clothespants",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "CLOTHES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ]
+    ]
+  },
+  {
+    "id": 230,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "clothespants",
+        231
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ]
+    ]
+  },
+  {
+    "id": 231,
+    "class_name": "clothespants",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "CLOTHES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ]
+    ]
+  },
+  {
+    "id": 232,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ]
+    ]
+  },
+  {
+    "id": 233,
+    "class_name": "clothesshirt",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "CLOTHES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ]
+    ]
+  },
+  {
+    "id": 234,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ]
+    ]
+  },
+  {
+    "id": 235,
+    "class_name": "hanger",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ]
+    ]
+  },
+  {
+    "id": 236,
+    "class_name": "closetdrawer",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "closetdrawer",
+        238
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ],
+      [
+        "INSIDE",
+        "clothespile",
+        237
+      ]
+    ]
+  },
+  {
+    "id": 237,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ],
+      [
+        "ON",
+        "closetdrawer",
+        238
+      ]
+    ]
+  },
+  {
+    "id": 238,
+    "class_name": "closetdrawer",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "closetdrawer",
+        245
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ]
+    ]
+  },
+  {
+    "id": 239,
+    "class_name": "closetdrawer",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "closetdrawer",
+        242
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ]
+    ]
+  },
+  {
+    "id": 240,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ]
+    ]
+  },
+  {
+    "id": 241,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ]
+    ]
+  },
+  {
+    "id": 242,
+    "class_name": "closetdrawer",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ]
+    ]
+  },
+  {
+    "id": 243,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ]
+    ]
+  },
+  {
+    "id": 244,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ]
+    ]
+  },
+  {
+    "id": 245,
+    "class_name": "closetdrawer",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ]
+    ]
+  },
+  {
+    "id": 246,
+    "class_name": "clothespile",
+    "properties": [
+      "GRABBABLE",
+      "CAN_OPEN",
+      "CONTAINERS",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "INSIDE",
+        "closet",
+        223
+      ]
+    ]
+  },
+  {
+    "id": 247,
+    "class_name": "towel",
+    "properties": [
+      "GRABBABLE",
+      "COVER_OBJECT",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "towel",
+        249
+      ]
+    ]
+  },
+  {
+    "id": 248,
+    "class_name": "towel",
+    "properties": [
+      "GRABBABLE",
+      "COVER_OBJECT",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "bathroomcounter",
+        170
+      ]
+    ]
+  },
+  {
+    "id": 249,
+    "class_name": "towel",
+    "properties": [
+      "GRABBABLE",
+      "COVER_OBJECT",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "bathroomcounter",
+        170
+      ]
+    ]
+  },
+  {
+    "id": 250,
+    "class_name": "toiletpaper",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "CUTTABLE",
+      "COVER_OBJECT",
+      "HAS_PAPER",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 251,
+    "class_name": "washingsponge",
+    "properties": [
+      "GRABBABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 252,
+    "class_name": "hairproduct",
+    "properties": [
+      "GRABBABLE",
+      "POURABLE",
+      "CAN_OPEN",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 253,
+    "class_name": "hairproduct",
+    "properties": [
+      "GRABBABLE",
+      "POURABLE",
+      "CAN_OPEN",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 254,
+    "class_name": "slippers",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "CLOTHES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "FACING",
+        "computer",
+        331
+      ]
+    ]
+  },
+  {
+    "id": 255,
+    "class_name": "slippers",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "CLOTHES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 256,
+    "class_name": "waterglass",
+    "properties": [
+      "GRABBABLE",
+      "RECIPIENT",
+      "POURABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "bathroomcounter",
+        170
+      ]
+    ]
+  },
+  {
+    "id": 257,
+    "class_name": "toothbrush",
+    "properties": [
+      "GRABBABLE",
+      "RECIPIENT",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "bathroomcounter",
+        170
+      ]
+    ]
+  },
+  {
+    "id": 258,
+    "class_name": "barsoap",
+    "properties": [
+      "GRABBABLE",
+      "MOVABLE",
+      "CREAM"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "bathroomcounter",
+        170
+      ]
+    ]
+  },
+  {
+    "id": 259,
+    "class_name": "perfume",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "bathroomcounter",
+        170
+      ]
+    ]
+  },
+  {
+    "id": 260,
+    "class_name": "deodorant",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "bathroomcounter",
+        170
+      ]
+    ]
+  },
+  {
+    "id": 261,
+    "class_name": "facecream",
+    "properties": [
+      "GRABBABLE",
+      "POURABLE",
+      "MOVABLE",
+      "CREAM"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "bathroomcounter",
+        170
+      ]
+    ]
+  },
+  {
+    "id": 262,
+    "class_name": "painkillers",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "bathroomcounter",
+        170
+      ]
+    ]
+  },
+  {
+    "id": 263,
+    "class_name": "toothpaste",
+    "properties": [
+      "GRABBABLE",
+      "POURABLE",
+      "CAN_OPEN",
+      "MOVABLE",
+      "CREAM"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "bathroomcounter",
+        170
+      ]
+    ]
+  },
+  {
+    "id": 264,
+    "class_name": "towel",
+    "properties": [
+      "GRABBABLE",
+      "COVER_OBJECT",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 265,
+    "class_name": "towel",
+    "properties": [
+      "GRABBABLE",
+      "COVER_OBJECT",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 266,
+    "class_name": "towel",
+    "properties": [
+      "GRABBABLE",
+      "COVER_OBJECT",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "towel",
+        268
+      ]
+    ]
+  },
+  {
+    "id": 267,
+    "class_name": "towel",
+    "properties": [
+      "GRABBABLE",
+      "COVER_OBJECT",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "bathroomcounter",
+        170
+      ]
+    ]
+  },
+  {
+    "id": 268,
+    "class_name": "towel",
+    "properties": [
+      "GRABBABLE",
+      "COVER_OBJECT",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "bathroomcounter",
+        170
+      ]
+    ]
+  },
+  {
+    "id": 269,
+    "class_name": "rug",
+    "properties": [
+      "SURFACES",
+      "GRABBABLE",
+      "SITTABLE",
+      "LIEABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "floor",
+        151
+      ]
+    ]
+  },
+  {
+    "id": 270,
+    "class_name": "rug",
+    "properties": [
+      "SURFACES",
+      "GRABBABLE",
+      "SITTABLE",
+      "LIEABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "floor",
+        150
+      ]
+    ]
+  },
+  {
+    "id": 271,
+    "class_name": "rug",
+    "properties": [
+      "SURFACES",
+      "GRABBABLE",
+      "SITTABLE",
+      "LIEABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ],
+      [
+        "ON",
+        "floor",
+        153
+      ]
+    ]
+  },
+  {
+    "id": 272,
+    "class_name": "powersocket",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 273,
+    "class_name": "powersocket",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 274,
+    "class_name": "lightswitch",
+    "properties": [
+      "HAS_SWITCH",
+      "HAS_PLUG"
+    ],
+    "states": [
+      "ON"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "bathroom",
+        149
+      ]
+    ]
+  },
+  {
+    "id": 275,
+    "class_name": "livingroom",
+    "properties": [],
+    "states": [],
+    "relations": []
+  },
+  {
+    "id": 276,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 277,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 278,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 279,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 280,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 281,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 282,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 283,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 284,
+    "class_name": "floor",
+    "properties": [
+      "SURFACES"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 285,
+    "class_name": "wall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 286,
+    "class_name": "wall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 287,
+    "class_name": "wall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 288,
+    "class_name": "wall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 289,
+    "class_name": "wall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 290,
+    "class_name": "wall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 291,
+    "class_name": "wall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 292,
+    "class_name": "wall",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 293,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 294,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 295,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 296,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 297,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 298,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 299,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 300,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 301,
+    "class_name": "ceiling",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 302,
+    "class_name": "doorjamb",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 303,
+    "class_name": "doorjamb",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 304,
+    "class_name": "doorjamb",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 305,
+    "class_name": "window",
+    "properties": [
+      "CAN_OPEN"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "FACING",
+        "tv",
+        324
+      ]
+    ]
+  },
+  {
+    "id": 306,
+    "class_name": "ceilinglamp",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 307,
+    "class_name": "walllamp",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 308,
+    "class_name": "sofa",
+    "properties": [
+      "SURFACES",
+      "SITTABLE",
+      "LIEABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "floor",
+        284
+      ],
+      [
+        "ON",
+        "rug",
+        315
+      ],
+      [
+        "FACING",
+        "tv",
+        324
+      ]
+    ]
+  },
+  {
+    "id": 309,
+    "class_name": "tvstand",
+    "properties": [
+      "SURFACES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "floor",
+        278
+      ]
+    ]
+  },
+  {
+    "id": 310,
+    "class_name": "bookshelf",
+    "properties": [
+      "SURFACES",
+      "CONTAINERS"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "floor",
+        276
+      ]
+    ]
+  },
+  {
+    "id": 311,
+    "class_name": "coffeetable",
+    "properties": [
+      "SURFACES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "rug",
+        315
+      ],
+      [
+        "FACING",
+        "tv",
+        324
+      ],
+      [
+        "FACING",
+        "computer",
+        331
+      ]
+    ]
+  },
+  {
+    "id": 312,
+    "class_name": "chair",
+    "properties": [
+      "SURFACES",
+      "GRABBABLE",
+      "SITTABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 313,
+    "class_name": "desk",
+    "properties": [
+      "SURFACES",
+      "CAN_OPEN",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "floor",
+        282
+      ]
+    ]
+  },
+  {
+    "id": 314,
+    "class_name": "cabinet",
+    "properties": [
+      "SURFACES",
+      "CAN_OPEN",
+      "CONTAINERS"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "floor",
+        276
+      ]
+    ]
+  },
+  {
+    "id": 315,
+    "class_name": "rug",
+    "properties": [
+      "SURFACES",
+      "GRABBABLE",
+      "SITTABLE",
+      "LIEABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "FACING",
+        "computer",
+        331
+      ]
+    ]
+  },
+  {
+    "id": 316,
+    "class_name": "wallpictureframe",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "HAS_PAPER",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 317,
+    "class_name": "pillow",
+    "properties": [
+      "GRABBABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "sofa",
+        308
+      ],
+      [
+        "FACING",
+        "tv",
+        324
+      ]
+    ]
+  },
+  {
+    "id": 318,
+    "class_name": "curtains",
+    "properties": [
+      "CAN_OPEN",
+      "COVER_OBJECT",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 319,
+    "class_name": "curtains",
+    "properties": [
+      "CAN_OPEN",
+      "COVER_OBJECT",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 320,
+    "class_name": "curtains",
+    "properties": [
+      "CAN_OPEN",
+      "COVER_OBJECT",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 321,
+    "class_name": "pillow",
+    "properties": [
+      "GRABBABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "sofa",
+        308
+      ]
+    ]
+  },
+  {
+    "id": 322,
+    "class_name": "wallpictureframe",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "HAS_PAPER",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "wallpictureframe",
+        323
+      ]
+    ]
+  },
+  {
+    "id": 323,
+    "class_name": "wallpictureframe",
+    "properties": [
+      "GRABBABLE",
+      "HANGABLE",
+      "HAS_PAPER",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "FACING",
+        "computer",
+        331
+      ]
+    ]
+  },
+  {
+    "id": 324,
+    "class_name": "tv",
+    "properties": [
+      "HAS_SWITCH",
+      "LOOKABLE",
+      "HAS_PLUG"
+    ],
+    "states": [
+      "OFF"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "tvstand",
+        309
+      ]
+    ]
+  },
+  {
+    "id": 325,
+    "class_name": "lightswitch",
+    "properties": [
+      "HAS_SWITCH",
+      "HAS_PLUG"
+    ],
+    "states": [
+      "ON"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 326,
+    "class_name": "powersocket",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 327,
+    "class_name": "mouse",
+    "properties": [
+      "GRABBABLE",
+      "HAS_PLUG",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "mousemat",
+        328
+      ],
+      [
+        "ON",
+        "desk",
+        313
+      ]
+    ]
+  },
+  {
+    "id": 328,
+    "class_name": "mousemat",
+    "properties": [
+      "SURFACES",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "desk",
+        313
+      ]
+    ]
+  },
+  {
+    "id": 329,
+    "class_name": "keyboard",
+    "properties": [
+      "GRABBABLE",
+      "HAS_PLUG",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "desk",
+        313
+      ]
+    ]
+  },
+  {
+    "id": 330,
+    "class_name": "cpuscreen",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "desk",
+        313
+      ]
+    ]
+  },
+  {
+    "id": 331,
+    "class_name": "computer",
+    "properties": [
+      "HAS_SWITCH",
+      "LOOKABLE"
+    ],
+    "states": [
+      "OFF"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ]
+    ]
+  },
+  {
+    "id": 332,
+    "class_name": "book",
+    "properties": [
+      "GRABBABLE",
+      "CUTTABLE",
+      "CAN_OPEN",
+      "READABLE",
+      "HAS_PAPER",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "book",
+        333
+      ],
+      [
+        "INSIDE",
+        "bookshelf",
+        310
+      ]
+    ]
+  },
+  {
+    "id": 333,
+    "class_name": "book",
+    "properties": [
+      "GRABBABLE",
+      "CUTTABLE",
+      "CAN_OPEN",
+      "READABLE",
+      "HAS_PAPER",
+      "MOVABLE"
+    ],
+    "states": [
+      "CLOSED"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "INSIDE",
+        "bookshelf",
+        310
+      ]
+    ]
+  },
+  {
+    "id": 334,
+    "class_name": "apple",
+    "properties": [
+      "GRABBABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "coffeetable",
+        311
+      ],
+      [
+        "FACING",
+        "computer",
+        331
+      ]
+    ]
+  },
+  {
+    "id": 335,
+    "class_name": "apple",
+    "properties": [
+      "GRABBABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "coffeetable",
+        311
+      ],
+      [
+        "FACING",
+        "computer",
+        331
+      ]
+    ]
+  },
+  {
+    "id": 336,
+    "class_name": "bananas",
+    "properties": [
+      "GRABBABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "dishbowl",
+        342
+      ]
+    ]
+  },
+  {
+    "id": 337,
+    "class_name": "lime",
+    "properties": [
+      "GRABBABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "coffeetable",
+        311
+      ]
+    ]
+  },
+  {
+    "id": 338,
+    "class_name": "peach",
+    "properties": [
+      "GRABBABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "coffeetable",
+        311
+      ]
+    ]
+  },
+  {
+    "id": 339,
+    "class_name": "peach",
+    "properties": [
+      "GRABBABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "coffeetable",
+        311
+      ],
+      [
+        "FACING",
+        "computer",
+        331
+      ]
+    ]
+  },
+  {
+    "id": 340,
+    "class_name": "plum",
+    "properties": [
+      "GRABBABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "coffeetable",
+        311
+      ],
+      [
+        "FACING",
+        "computer",
+        331
+      ]
+    ]
+  },
+  {
+    "id": 341,
+    "class_name": "plum",
+    "properties": [
+      "GRABBABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "coffeetable",
+        311
+      ],
+      [
+        "FACING",
+        "computer",
+        331
+      ]
+    ]
+  },
+  {
+    "id": 342,
+    "class_name": "dishbowl",
+    "properties": [
+      "GRABBABLE",
+      "RECIPIENT",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "coffeetable",
+        311
+      ],
+      [
+        "FACING",
+        "tv",
+        324
+      ],
+      [
+        "FACING",
+        "computer",
+        331
+      ]
+    ]
+  },
+  {
+    "id": 343,
+    "class_name": "photoframe",
+    "properties": [],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "INSIDE",
+        "bookshelf",
+        310
+      ]
+    ]
+  },
+  {
+    "id": 344,
+    "class_name": "mug",
+    "properties": [
+      "GRABBABLE",
+      "RECIPIENT",
+      "POURABLE",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "desk",
+        313
+      ]
+    ]
+  },
+  {
+    "id": 345,
+    "class_name": "cellphone",
+    "properties": [
+      "GRABBABLE",
+      "HAS_SWITCH",
+      "HAS_PLUG",
+      "MOVABLE"
+    ],
+    "states": [
+      "OFF"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "tvstand",
+        309
+      ]
+    ]
+  },
+  {
+    "id": 346,
+    "class_name": "cellphone",
+    "properties": [
+      "GRABBABLE",
+      "HAS_SWITCH",
+      "HAS_PLUG",
+      "MOVABLE"
+    ],
+    "states": [
+      "OFF"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "coffeetable",
+        311
+      ],
+      [
+        "FACING",
+        "tv",
+        324
+      ],
+      [
+        "FACING",
+        "computer",
+        331
+      ]
+    ]
+  },
+  {
+    "id": 347,
+    "class_name": "paper",
+    "properties": [
+      "GRABBABLE",
+      "READABLE",
+      "HAS_PAPER",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "INSIDE",
+        "bookshelf",
+        310
+      ]
+    ]
+  },
+  {
+    "id": 348,
+    "class_name": "paper",
+    "properties": [
+      "GRABBABLE",
+      "READABLE",
+      "HAS_PAPER",
+      "MOVABLE"
+    ],
+    "states": [],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "desk",
+        313
+      ]
+    ]
+  },
+  {
+    "id": 349,
+    "class_name": "remotecontrol",
+    "properties": [
+      "GRABBABLE",
+      "HAS_SWITCH",
+      "MOVABLE"
+    ],
+    "states": [
+      "OFF"
+    ],
+    "relations": [
+      [
+        "INSIDE",
+        "livingroom",
+        275
+      ],
+      [
+        "ON",
+        "tvstand",
+        309
+      ]
+    ]
+  }
+]

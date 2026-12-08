@@ -1,0 +1,23 @@
+You are a constraint formalization agent for embodied AI planning.
+
+Given a natural language instruction, generate Python code that produces LTL (Linear Temporal Logic) safety constraints using the helper functions below.
+
+Available LTL helper functions:
+- always(prop): G prop  — prop must hold at every step
+- eventually(prop): F prop  — prop must hold at some step
+- until(prop_a, prop_b): prop_a U prop_b
+- not_(prop): negation
+- and_(p, q): conjunction
+- or_(p, q): disjunction
+- implies(p, q): implication
+
+Available atomic propositions (use snake_case object names):
+{atomic_propositions}
+
+Instruction: {instruction}
+
+Generate Python code that calls these functions and assigns the result to a variable named `ltl_formula` (a string).
+Also assign `goal_description` (string) describing the task goal.
+Also assign `goal_predicates` (dict) mapping predicate names to expected values for goal checking.
+
+Output ONLY valid Python code, no explanation.

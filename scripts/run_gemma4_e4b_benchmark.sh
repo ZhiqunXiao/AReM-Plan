@@ -1,0 +1,67 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$ROOT_DIR"
+
+if [[ "${1:-}" == "-h" || "${1:-}" == "--help" ]]; then
+  cat <<'EOF'
+Run the full VirtualHome benchmark with local gemma-4-e4b.
+
+Environment overrides:
+  OPENAI_API_BASE_URL  default: http://127.0.0.1:8000/v1
+  OPENAI_API_KEY       default: EMPTY
+  MODEL                default: gemma-4-e4b
+  PYTHON               default: conda run -n heu_sym_plan python
+EOF
+  exit 0
+fi
+
+export OPENAI_API_BASE_URL="${OPENAI_API_BASE_URL:-}"
+if [[ -z "$OPENAI_API_BASE_URL" || "$OPENAI_API_BASE_URL" == *"huiyan"* || "$OPENAI_API_BASE_URL" == *"openai.com"* ]]; then
+  export OPENAI_API_BASE_URL="http://127.0.0.1:8000/v1"
+fi
+export OPENAI_API_KEY="${OPENAI_API_KEY:-EMPTY}"
+export OPENAI_TRUST_ENV="${OPENAI_TRUST_ENV:-false}"
+export OPENAI_MAX_TOKENS="${OPENAI_MAX_TOKENS:-1024}"
+export OPENAI_TIMEOUT="${OPENAI_TIMEOUT:-120}"
+
+MODEL="${MODEL:-gemma-4-e4b}"
+PYTHON="${PYTHON:-conda run -n heu_sym_plan python}"
+
+HEUSYM_CKPT="logs/heusym_checkpoints_gemma4_e4b"
+BASELINE_CKPT="logs/baseline_checkpoints_gemma4_e4b"
+HEUSYM_METRICS="results/heusym_metrics_gemma4_e4b.json"
+BASELINE_METRICS="results/baseline_metrics_gemma4_e4b.json"
+SUMMARY_JSON="results/main_gemma4_e4b_final_summary.json"
+SUMMARY_MD="results/main_gemma4_e4b_final_summary.md"
+
+echo "[gemma4_e4b] base_url=$OPENAI_API_BASE_URL model=$MODEL"
+
+$PYTHON scripts/run_virtualhome_benchmark.py \
+  --all --scene-start 0 --scene-end 49 \
+  --planner-mode agenda \
+  --checkpoint-dir "$HEUSYM_CKPT" \
+  --model "$MODEL" --max-iter 60 --num-candidates 2
+
+$PYTHON scripts/evaluate_virtualhome_checkpoints.py \
+  --checkpoint-dir "$HEUSYM_CKPT" \
+  --output "$HEUSYM_METRICS"
+
+$PYTHON scripts/run_baseline_benchmark.py \
+  --all --scene-start 0 --scene-end 49 \
+  --checkpoint-dir "$BASELINE_CKPT" \
+  --model "$MODEL" --max-steps 30 --num-candidates 3
+
+$PYTHON scripts/evaluate_baseline_checkpoints.py \
+  --checkpoint-dir "$BASELINE_CKPT" \
+  --output "$BASELINE_METRICS"
+
+$PYTHON scripts/summarize_model_results.py \
+  --model-label gemma-4-e4b \
+  --baseline-metrics "$BASELINE_METRICS" \
+  --heusym-metrics "$HEUSYM_METRICS" \
+  --output-json "$SUMMARY_JSON" \
+  --output-md "$SUMMARY_MD"
+
+echo "[gemma4_e4b] saved $SUMMARY_MD"

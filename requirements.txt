@@ -1,0 +1,30 @@
+# AReM-Plan dependencies
+# Recorded experiment environment: Python 3.10
+#
+# Spot is NOT listed here on purpose: it must be installed from conda-forge
+# because AReM-Plan uses Spot's automata Python API and BuDDy bindings. The
+# similarly named PyPI packages `spot` and `buddy` are unrelated and must not
+# be installed. See "Core Installation" in README.md.
+
+## Core planning and verification
+openai>=1.0.0            # LLM calls (planner/llm_client.py)
+httpx>=0.27              # custom http_client when OPENAI_TRUST_ENV=false
+langgraph>=0.2.0         # StateGraph-based planning graph (planner/pipeline.py)
+
+## Optional: exact prompt token accounting
+# Only needed when TOKENIZER_PATH is set; otherwise a character estimate is used.
+transformers>=4.30
+
+## Figures for the component ablation
+matplotlib>=3.7          # scripts/run_heusym_ablation.py
+
+## Franka / Isaac Sim tier only (Python 3.11, installed separately)
+# The Isaac Sim stack brings its own NumPy/PyTorch; do not install these into
+# the planning environment.
+# numpy>=1.26,<2
+# Pillow>=10
+# isaacsim[all,extscache]==5.1.0     # --extra-index-url https://pypi.nvidia.com
+# isaaclab==0.54.4
+
+## Development (optional)
+# pytest>=7.0

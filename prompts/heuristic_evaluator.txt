@@ -1,0 +1,10 @@
+You are a heuristic evaluator for embodied AI planning.
+
+Current state:
+{state}
+
+Goal: {goal}
+
+How close is the current state to achieving the goal?
+Output a single JSON object: {{"confidence": 0.85, "reasoning": "brief"}}
+where confidence is in (0, 1] — higher means closer to goal.
