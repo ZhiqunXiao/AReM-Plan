@@ -1,4 +1,35 @@
+<div align="center">
+
 # AReM-Plan: An Agenda-Guided Neuro-Symbolic Framework for Safe Embodied Task Planning
+
+<h3>AAAI 2027</h3>
+
+<p>
+  <a href="https://zhiqunxiao.github.io/">Zhiqun Xiao</a><sup>1,2</sup>,
+  Shuo Yang<sup>3</sup>,
+  <a href="https://www.ce.cit.tum.de/air/people/yuhong-huang/">Yuhong Huang</a><sup>4</sup>,
+  Yuxin Zhao<sup>1,2</sup>,
+  Li Dong<sup>1,2</sup>,
+  Youren Chen<sup>1,2</sup>,
+  Xinjun Mao</a><sup>1,2*</sup>
+</p>
+
+<p>
+  <sup>1</sup>State Key Laboratory of Complex & Critical Software Environment, College of Computer Science and Technology, National University of Defense Technology, China &nbsp;&nbsp;&nbsp; <br>
+  <sup>2</sup>Department of Computer Science, College of Computer Science and Technology, National University of Defense Technology, China &nbsp;&nbsp;&nbsp; <br>
+  <sup>3</sup>College of Systems Engineering, National University of Defense Technology, China<br>
+  <sup>4</sup>School of Electrical and Electronic Engineering, Nanyang Technological University, Singapore<br>
+  <sub><sup>*</sup>Corresponding author &nbsp;&nbsp; </sub>
+</p>
+
+<p>
+  <a href="https://aaai.org/conference/aaai/aaai-27/"><img src="https://img.shields.io/badge/Venue-AAAI_2027-111827.svg?style=flat-square" alt="AAAI 2027"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square" alt="License"></a>
+</p>
+
+</div>
+
+---
 
 ![AReM-Plan framework: task and safety constraints are compiled into a typed agenda, grounded into symbolic actions, and checked by a temporal monitor before execution.](assets/arem_plan_framework.png)
 
